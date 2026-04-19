@@ -4,12 +4,13 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Gustavo Ryan Gomes Guedes
+- Matricula: 928295
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Preview](public/tela_alert.png)
+![Preview](public/tela_console.png)
 
 
 
